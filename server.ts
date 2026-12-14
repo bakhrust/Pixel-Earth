@@ -18,8 +18,8 @@ const DATA_DIR = path.join(__dirname, 'data');
 const STATE_FILE = path.join(DATA_DIR, 'season-state.json');
 const SEASON_DURATION_MS = 30 * 24 * 60 * 60 * 1000; // 30 days
 const MAX_CHAT_HISTORY = 60;
-const CHALLENGE_TTL_MS = 90_000;
-const MIN_HUMAN_DELAY_MS = 450;
+const CHALLENGE_TTL_MS = 180_000;
+const MIN_HUMAN_DELAY_MS = 100;
 
 interface DailyVotesRecord {
   date: string; // YYYY-MM-DD (UTC)

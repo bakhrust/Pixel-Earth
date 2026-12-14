@@ -160,7 +160,7 @@ export const AntiSpamVoteModal: React.FC<AntiSpamVoteModalProps> = ({
 
       if (!res.ok) {
         setError(data.error || 'Verification failed. Try again!');
-        await loadChallenge();
+        setSubmitting(false);
         return;
       }
 
