@@ -105,13 +105,13 @@ export const AntiSpamVoteModal: React.FC<AntiSpamVoteModalProps> = ({
   }, [onAlreadyVoted, onClose]);
 
   useEffect(() => {
-    if (countryCode) {
+    if (countryCode && !challenge) {
       loadChallenge();
-    } else {
+    } else if (!countryCode) {
       setChallenge(null);
       setError(null);
     }
-  }, [countryCode, loadChallenge]);
+  }, [countryCode, challenge, loadChallenge]);
 
   if (!countryCode) return null;
 
