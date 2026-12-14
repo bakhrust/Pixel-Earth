@@ -1,0 +1,8 @@
+{
+  "name": "PixelEarth: Country Battle",
+  "description": "Anonymous 30-day global voting battle on an interactive pixel world map. Cast 1 vote per day for your homeland.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

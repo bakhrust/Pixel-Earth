@@ -1,0 +1,49 @@
+{
+  "seasonNumber": 1,
+  "seasonStartsAt": 1797270189249,
+  "seasonEndsAt": 1799862189249,
+  "anonSalt": "959963e0052f0a4e5c0d12f5bd0402bd",
+  "votes": {},
+  "dailyVotes": {
+    "date": "2026-12-14",
+    "voters": {}
+  },
+  "chatMessages": {
+    "global": [
+      {
+        "id": "20aa42cc-7cf1-4607-b98a-ba4533287f24",
+        "room": "global",
+        "username": "TestBot",
+        "countryCode": "US",
+        "text": "Hello world",
+        "ts": 1797270893689
+      },
+      {
+        "id": "1a7ce760-8ac1-4434-a113-e6ecb7ef4045",
+        "room": "global",
+        "username": "POX",
+        "countryCode": "CA",
+        "text": "Hello",
+        "ts": 1797270951540
+      },
+      {
+        "id": "5b5d88f1-67d5-4942-a283-4abada32d67d",
+        "room": "global",
+        "username": "POX",
+        "countryCode": "DE",
+        "text": "Hi",
+        "ts": 1797271203328
+      }
+    ],
+    "country:CA": [
+      {
+        "id": "8a718f69-b74f-40e3-a79e-02e9ba1adfed",
+        "room": "country:CA",
+        "username": "POX",
+        "countryCode": "CA",
+        "text": "Hi",
+        "ts": 1797271052939
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Pixelify Sans", system-ui, sans-serif;
+  --font-sans: "Nunito", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #eef5ff;
+    color: #18181b;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: contain;
+  }
+
+  h1, h2, h3, .font-pixel {
+    font-family: var(--font-display);
+  }
+}
+
+.pixel-grid-bg {
+  background-color: #eef5ff;
+  background-image:
+    linear-gradient(to right, rgba(37, 99, 235, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(37, 99, 235, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.pixel-ocean-bg {
+  background-color: #93d5ff;
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.35) 1.5px, transparent 1.5px);
+  background-size: 16px 16px;
+}
+
+.pixel-card {
+  background-color: #ffffff;
+  border: 2.5px solid #18181b;
+  border-radius: 14px;
+  box-shadow: 4px 4px 0px #18181b;
+}
+
+.pixel-card-sm {
+  background-color: #ffffff;
+  border: 2px solid #18181b;
+  border-radius: 10px;
+  box-shadow: 3px 3px 0px #18181b;
+}
+
+.pixel-btn {
+  border: 2.5px solid #18181b;
+  border-radius: 12px;
+  box-shadow: 0px 4px 0px #18181b;
+  transition: transform 90ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 90ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.pixel-btn:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0px 1px 0px #18181b;
+}
+
+.pixel-btn-arcade {
+  border: 3px solid #18181b;
+  border-radius: 18px;
+  box-shadow: 0px 6px 0px #18181b;
+  transition: transform 70ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 70ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.pixel-btn-arcade:active:not(:disabled) {
+  transform: translateY(5px);
+  box-shadow: 0px 1px 0px #18181b;
+}
+
+@keyframes float-up-fade {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(0.9);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(-50%, -28px) scale(1.15);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -56px) scale(0.95);
+  }
+}
+
+.animate-float-vote {
+  animation: float-up-fade 650ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes mascot-hop {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-mascot-hop {
+  animation: mascot-hop 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-mascot-hop,
+  .animate-float-vote {
+    animation: none !important;
+  }
+  .pixel-btn,
+  .pixel-btn-arcade {
+    transition: none !important;
+  }
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
